@@ -1,17 +1,16 @@
 import java.util.Scanner;
 
 /**
- * MEMBER 2 - Service Selection (standalone demo)
+ * INDIVIDUAL WORK FILE - MEMBER 2
+ * Module: Service Selection (completed & updated)
  *
- * This module lets each registered customer choose one of four vehicle
- * services. It stores the selected service name and its cost, validates
- * the user's input, and keeps asking until a valid choice (1-4) is given.
+ * Lets each customer choose a service, validates the input and stores
+ * the selected service name along with its cost.
  */
-public class ServiceSelection {
+public class Member2_ServiceSelection {
 
     static Scanner sc = new Scanner(System.in);
 
-    // Service menu data
     static final String[] SERVICE_NAMES = {
             "General Service",
             "Oil Change",
@@ -50,6 +49,20 @@ public class ServiceSelection {
         }
     }
 
+    // Select service for every customer
+    static void selectService(String[] customer, String[] service, int[] cost, int n) {
+        for (int i = 0; i < n; i++) {
+            System.out.println("\nCustomer: " + customer[i]);
+            displayServiceMenu();
+
+            int choice = readServiceChoice();
+            service[i] = SERVICE_NAMES[choice - 1];
+            cost[i] = SERVICE_COSTS[choice - 1];
+
+            System.out.println("Selected Service: " + service[i] + " (Rs. " + cost[i] + ")");
+        }
+    }
+
     public static void main(String[] args) {
 
         System.out.println("MEMBER 2 - SERVICE SELECTION MODULE");
@@ -63,29 +76,16 @@ public class ServiceSelection {
         sc.nextLine();
 
         String[] customer = new String[n];
-        String[] service = new String[n];
-        int[] cost = new int[n];
-
-        // Register customer names for this demo
         for (int i = 0; i < n; i++) {
             System.out.println("\nCustomer " + (i + 1));
             System.out.print("Enter customer name: ");
             customer[i] = sc.nextLine();
         }
 
-        // Select service for each customer
-        for (int i = 0; i < n; i++) {
-            System.out.println("\nCustomer: " + customer[i]);
-            displayServiceMenu();
+        String[] service = new String[n];
+        int[] cost = new int[n];
+        selectService(customer, service, cost, n);
 
-            int choice = readServiceChoice();
-            service[i] = SERVICE_NAMES[choice - 1];
-            cost[i] = SERVICE_COSTS[choice - 1];
-
-            System.out.println("Selected Service: " + service[i] + " (Rs. " + cost[i] + ")");
-        }
-
-        // Show the service selection summary
         System.out.println("\n===== SERVICE SELECTION SUMMARY =====");
         for (int i = 0; i < n; i++) {
             System.out.println("Customer: " + customer[i]);
