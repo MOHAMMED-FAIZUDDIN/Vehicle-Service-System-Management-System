@@ -51,9 +51,9 @@ in four stages:
 
 | Member | GitHub Username | Module | Contribution |
 |--------|-----------------|--------|--------------|
-| Member 1 | @Barath07-hub | Customer Registration | Implemented `registerCustomer()` in `Main.java`. Reads each customer's name and vehicle number and stores them. Standalone work file: `Member1_CustomerRegistration.java` (upload pending). |
+| Member 1 | @ksivakesava8 | Customer Registration | Implemented `registerCustomer()` in `Main.java`. Reads each customer's name and vehicle number and stores them. Standalone work file: `Member1_CustomerRegistration.java` (upload pending). |
 | Member 2 | @MOHAMMED-FAIZUDDIN | Service Selection | Implemented the completed `selectService()` with `displayServiceMenu()` and `readServiceChoice()` in `Main.java`. Displays the service menu with prices, validates the choice (rejects out-of-range and non-numeric input), stores the selected service and cost, and shows a confirmation. Standalone work file: `Member2_ServiceSelection.java`. |
-| Member 3 | @ksivakesava8 | Technician Assignment | Implemented `assignTechnician()` in `Main.java`. Assigns a technician to each customer. Standalone work file: `Member3_TechnicianAssignment.java`. |
+| Member 3 | @Barath07-hub | Technician Assignment | Implemented `assignTechnician()` in `Main.java`. Assigns a technician to each customer. Standalone work file: `Member3_TechnicianAssignment.java`. |
 | Member 4 | @naaf13 | Bill Generation | Implemented `generateBill()` in `Main.java`. Prints the final service bill with customer, vehicle, service, technician and total cost. Standalone work file: `Member4_BillGeneration.java`. |
 
 ### Member 2 - Service Selection (Completed Work)
