@@ -1,0 +1,52 @@
+VEHICLE SERVICE MANAGEMENT SYSTEM
+Enter number of customers: 2
+
+Customer 1
+Enter customer name: Rahul Sharma
+Enter vehicle number: MH12AB1234
+
+Customer 2
+Enter customer name: Priya Patil
+Enter vehicle number: MH14XY5678
+
+Customer: Rahul Sharma
+1. General Service - 500
+2. Oil Change - 800
+3. Brake Service - 1000
+4. Full Service - 1500
+Enter choice (1-4): 9
+Invalid choice. Please enter a number from 1 to 4.
+Enter choice (1-4): abc
+Invalid choice. Please enter a number from 1 to 4.
+Enter choice (1-4): 2
+Selected Service: Oil Change (Rs. 800)
+
+Customer: Priya Patil
+1. General Service - 500
+2. Oil Change - 800
+3. Brake Service - 1000
+4. Full Service - 1500
+Enter choice (1-4): 4
+Selected Service: Full Service (Rs. 1500)
+
+Customer: Rahul Sharma
+Enter technician name: Amit
+
+Customer: Priya Patil
+Enter technician name: Suresh
+
+===== SERVICE BILL =====
+Customer: Rahul Sharma
+Vehicle: MH12AB1234
+Service: Oil Change
+Technician: Amit
+Total Cost: Rs. 800
+========================
+
+===== SERVICE BILL =====
+Customer: Priya Patil
+Vehicle: MH14XY5678
+Service: Full Service
+Technician: Suresh
+Total Cost: Rs. 1500
+========================
