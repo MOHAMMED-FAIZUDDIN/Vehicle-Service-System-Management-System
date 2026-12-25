@@ -16,7 +16,7 @@ choose a service, assigns a technician, and finally prints a service bill.
 ## Member 2 - Service Selection (Completed Work)
 
 Member 2's module is implemented in `selectService()` inside `Main.java` and
-is also available as a standalone demo in `ServiceSelection.java`.
+is also available as a standalone demo in `Member2_ServiceSelection.java`.
 
 What the completed module does:
 
@@ -42,9 +42,9 @@ What the completed module does:
 
 ```
 Vehicle-Service-System-Management-System/
-├── Main.java                 # Complete integrated project
-├── ServiceSelection.java     # Member 2's module as a standalone demo
-├── Sample-Output.txt         # Example run of the program
+├── Main.java                    # Complete integrated project
+├── Member2_ServiceSelection.java # Member 2's module as a standalone demo
+├── Sample-Output.txt            # Example run of the program
 ├── README.md
 └── .gitignore
 ```
@@ -64,8 +64,8 @@ java Main
 To run Member 2's standalone module:
 
 ```bash
-javac ServiceSelection.java
-java ServiceSelection
+javac Member2_ServiceSelection.java
+java Member2_ServiceSelection
 ```
 
 ## Sample Output
